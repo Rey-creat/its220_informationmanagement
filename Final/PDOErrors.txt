@@ -1,0 +1,26 @@
+PDOException: SQLSTATE[HY000] [1049] Unknown database 'db_product' in C:\xampp\htdocs\Project\Classes\Database.php:15
+Stack trace:
+#0 C:\xampp\htdocs\Project\Classes\Database.php(15): PDO->__construct('mysql:host=loca...', 'root', '')
+#1 C:\xampp\htdocs\Project\partial\header.php(6): Database::connectDB()
+#2 C:\xampp\htdocs\Project\view.php(1): include('C:\\xampp\\htdocs...')
+#3 {main}PDOException: SQLSTATE[HY000] [1049] Unknown database 'db_product' in C:\xampp\htdocs\Project\Classes\Database.php:15
+Stack trace:
+#0 C:\xampp\htdocs\Project\Classes\Database.php(15): PDO->__construct('mysql:host=loca...', 'root', '')
+#1 C:\xampp\htdocs\Project\partial\header.php(6): Database::connectDB()
+#2 C:\xampp\htdocs\Project\view.php(1): include('C:\\xampp\\htdocs...')
+#3 {main}PDOException: SQLSTATE[HY000] [1049] Unknown database 'db_product' in C:\xampp\htdocs\Project\Classes\Database.php:15
+Stack trace:
+#0 C:\xampp\htdocs\Project\Classes\Database.php(15): PDO->__construct('mysql:host=loca...', 'root', '')
+#1 C:\xampp\htdocs\Project\partial\header.php(6): Database::connectDB()
+#2 C:\xampp\htdocs\Project\view.php(1): include('C:\\xampp\\htdocs...')
+#3 {main}PDOException: SQLSTATE[HY000] [1049] Unknown database 'db_product' in C:\xampp\htdocs\Project\Classes\Database.php:15
+Stack trace:
+#0 C:\xampp\htdocs\Project\Classes\Database.php(15): PDO->__construct('mysql:host=loca...', 'root', '')
+#1 C:\xampp\htdocs\Project\partial\header.php(6): Database::connectDB()
+#2 C:\xampp\htdocs\Project\view.php(1): include('C:\\xampp\\htdocs...')
+#3 {main}PDOException: SQLSTATE[HY000] [1049] Unknown database 'db_product' in C:\xampp\htdocs\Project\Classes\Database.php:15
+Stack trace:
+#0 C:\xampp\htdocs\Project\Classes\Database.php(15): PDO->__construct('mysql:host=loca...', 'root', '')
+#1 C:\xampp\htdocs\Project\partial\header.php(6): Database::connectDB()
+#2 C:\xampp\htdocs\Project\view.php(1): include('C:\\xampp\\htdocs...')
+#3 {main}

@@ -1,0 +1,156 @@
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url(../img/bg.jpg);
+    background-position: center;
+    background-size: cover;
+    
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;    
+}
+
+.logo {
+    height: 130px;
+    width: 15%;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    position: relative;
+    
+}
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background: #fff;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.5s;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.leftside {
+    max-width: 50%;
+}
+
+.leftside h2 {
+    color: #fff;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.leftside p {
+     padding: 10px;
+    font-size: 18px;
+    color: #fff ;
+    line-height: 1.5;
+    opacity: 85%;
+}
+
+.rightside {
+    margin-top: 8%;
+    max-width: 450px;
+    box-shadow: 0 4px 8px rgba(51, 51, 51, 0.3); 
+}
+
+.loginForm {
+    height: 350px;
+    width: 100%;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: #fff;
+}
+
+.form.login h2 {
+    margin-bottom: 20px;
+    color:#370617;
+}
+
+.f-row {
+    margin-bottom: 15px;
+}
+
+.f-row label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.f-row input {
+    width: 428px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: 	#370617;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background:#7B1818;
+}
+
+.additional-options {
+    margin-top: 10px;
+    text-align: center;
+    padding: 12px;
+}
+
+.forgot-password {
+    text-decoration: none;
+    color: #000;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.signup {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.signup a:hover {
+    text-decoration: underline;
+}
